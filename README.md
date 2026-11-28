@@ -87,7 +87,7 @@ JSON-RPC messages.
 ## Data and current behavior
 
 Demo bookings, menu items, kitchen hours, and orders are stored in JSON files
-under `data/`. The configured breakfast service runs from 07:00 to 10:00
+under `data/`. The configured breakfast service runs from 07:00 to 11:00
 in the `Asia/Kolkata` timezone.
 
 Food orders are immediate, not scheduled for a future time. The kitchen must

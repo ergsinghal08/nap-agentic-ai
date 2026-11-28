@@ -1,0 +1,36 @@
+{
+  "orders": [
+    {
+      "order_id": "ORD-C542906E",
+      "guest_id": "G001",
+      "room": "305",
+      "items": [
+        {
+          "item_id": "M001",
+          "item_name": "Veg Sandwich",
+          "quantity": 1,
+          "unit_price": 120,
+          "subtotal": 120,
+          "allergens": [
+            "gluten",
+            "dairy"
+          ]
+        },
+        {
+          "item_id": "M002",
+          "item_name": "Coffee",
+          "quantity": 1,
+          "unit_price": 60,
+          "subtotal": 60,
+          "allergens": [
+            "dairy"
+          ]
+        }
+      ],
+      "total_amount": 180,
+      "currency": "INR",
+      "placed_at": "2026-11-28T10:32:59+05:30",
+      "status": "confirmed"
+    }
+  ]
+}

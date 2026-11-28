@@ -1,0 +1,12 @@
+Sunrise Hostel Concierge
+Guest room: 305
+Type 'exit' to end the conversation.
+
+You: [11/28/26 09:54:39] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+[11/28/26 09:54:40] INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+
+Concierge: Your checkout date is **November 29, 2026** and you are staying in **room 305**. If you need anything else or have any special requests, just let me know!
+
+You: Concierge: Thank you for staying with us!

@@ -1,0 +1,38 @@
+Sunrise Hostel Concierge
+Guest room: 305
+Type 'exit' to end the conversation.
+
+You: [11/28/26 10:12:03] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+
+Concierge: The kitchen is currently open and operating its breakfast service (07:00 – 11:00). What would you like to order?
+
+You: [11/28/26 10:12:14] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+[11/28/26 10:12:15] INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+
+Concierge: Here’s the current menu and kitchen status (as of 10:12 AM, Asia/Kolkata):
+
+| Item ID | Dish | Price | Allergens | Stock |
+|---------|------|-------|-----------|-------|
+| M001 | Veg Sandwich | ₹120 | gluten, dairy | 10 |
+| M002 | Coffee | ₹60 | dairy | 18 |
+| M003 | Paneer Wrap | ₹150 | dairy, gluten | 8 |
+| M004 | Masala Dosa | ₹110 | – | **0** |
+| M005 | Peanut Butter Toast | ₹90 | peanuts, gluten | 5 |
+| M006 | Fruit Bowl | ₹100 | – | 10 |
+| M007 | Masala Tea | ₹40 | dairy | 15 |
+| M008 | Cheese Pizza | ₹200 | gluten, dairy | 6 |
+
+**Kitchen Hours**
+
+- Breakfast: 07:00 – 11:00  
+- Lunch: 12:00 – 15:00  
+- Dinner: 18:00 – 22:00  
+
+The kitchen is currently open for breakfast service. What would you like to order?
+
+You: Concierge: Thank you for staying with us!

@@ -1,0 +1,76 @@
+{
+  "menu": [
+    {
+      "item_id": "M001",
+      "name": "Veg Sandwich",
+      "price": 120,
+      "allergens": [
+        "gluten",
+        "dairy"
+      ],
+      "stock": 9
+    },
+    {
+      "item_id": "M002",
+      "name": "Coffee",
+      "price": 60,
+      "allergens": [
+        "dairy"
+      ],
+      "stock": 17
+    },
+    {
+      "item_id": "M003",
+      "name": "Paneer Wrap",
+      "price": 150,
+      "allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "stock": 8
+    },
+    {
+      "item_id": "M004",
+      "name": "Masala Dosa",
+      "price": 110,
+      "allergens": [],
+      "stock": 0
+    },
+    {
+      "item_id": "M005",
+      "name": "Peanut Butter Toast",
+      "price": 90,
+      "allergens": [
+        "peanuts",
+        "gluten"
+      ],
+      "stock": 5
+    },
+    {
+      "item_id": "M006",
+      "name": "Fruit Bowl",
+      "price": 100,
+      "allergens": [],
+      "stock": 10
+    },
+    {
+      "item_id": "M007",
+      "name": "Masala Tea",
+      "price": 40,
+      "allergens": [
+        "dairy"
+      ],
+      "stock": 15
+    },
+    {
+      "item_id": "M008",
+      "name": "Cheese Pizza",
+      "price": 200,
+      "allergens": [
+        "gluten",
+        "dairy"
+      ],
+      "stock": 6
+    }
+  ]
+}

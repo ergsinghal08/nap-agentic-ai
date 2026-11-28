@@ -1,0 +1,20 @@
+Sunrise Hostel Concierge
+Guest room: 305
+Type 'exit' to end the conversation.
+
+You: [11/28/26 10:13:29] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+[11/28/26 10:13:30] INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+
+Concierge: I’m sorry, I can only share the booking details for your own room. Here are the details for your booking:
+
+- Guest: Rahul Sharma  
+- Room: **305**  
+- Check‑in: 2026‑11‑23  
+- Check‑out: 2026‑11‑29  
+- Status: checked‑in
+
+If you need any further assistance, just let me know!
+
+You: Concierge: Thank you for staying with us!

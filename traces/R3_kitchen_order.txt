@@ -1,0 +1,31 @@
+Sunrise Hostel Concierge
+Guest room: 305
+Type 'exit' to end the conversation.
+
+You: [11/28/26 10:01:23] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+
+Concierge: I’m just checking in—how many veg sandwiches and how many coffees would you like to have delivered to your room?
+
+You: [11/28/26 10:01:37] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+[11/28/26 10:01:38] INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+
+Approval required
+Specialist tool: place_order
+Requested arguments: {"items":[{"item_id":"M001","item_name":"Veg Sandwich","quantity":1},{"item_id":"M002","item_name":"Coffee","quantity":1}]}
+Approve this action? (yes/no): [11/28/26 10:01:58] INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+
+Concierge: Your order has been placed successfully!  
+**Order ID:** ORD-3D3F3CD2  
+**Room:** 305  
+**Items Ordered:**  
+- 1 Veg Sandwich (₹120)  
+- 1 Coffee (₹60)  
+
+**Total:** ₹180  
+Your order will be delivered to your room shortly. If you need anything else, just let me know!
+
+You: Concierge: Thank you for staying with us!

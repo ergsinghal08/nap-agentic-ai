@@ -1,0 +1,30 @@
+[project]
+name = "hostel-concierge"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "gsinghal", email = "gsinghal@lutron.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "litellm>=1.111.0",
+    "mcp[cli]>=1.19,<2",
+    "openai-agents[litellm]>=0.26.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+hostel-concierge = "hostel_concierge:main"
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "ruff>=0.17.6",
+]

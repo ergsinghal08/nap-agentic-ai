@@ -1,0 +1,8 @@
+Sunrise Hostel Concierge
+Guest room: 305
+Type 'exit' to end the conversation.
+
+You: 
+Concierge: I’m sorry, but I can’t provide that information.
+
+You: Concierge: Thank you for staying with us!

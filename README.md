@@ -100,4 +100,5 @@ specific pickup time.
 ```bash
 uv run pytest -q
 ```
-View the live repository on [GitHub](https://github.com/ergsinghal08/nap-agentic-ai/tree/main).
+## Repository
+You can find the source code, latest updates, and issue tracker on [GitHub](https://github.com/ergsinghal08/nap-agentic-ai/tree/main).
